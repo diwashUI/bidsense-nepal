@@ -1,0 +1,97 @@
+{
+  "created": "2026-12-03",
+  "note": "Starter eval set. Every question is drawn from a real SBD PDF in data/pdfs. Expected answers were read from the extracted text by hand on Dec 3, 2026. Page numbers are PDF pages (1-based) in the extracted text. Question 10 tests unknown-field handling: the correct answer is that the information is not available from text extraction.",
+  "questions": [
+    {
+      "expected": "On or before 12:00 PM on 12/24/2026, submitted through bolpatra.gov.np/egp.",
+      "id": "E01",
+      "office": "Department of Archaeology",
+      "pdf": "ff372afe-works.pdf",
+      "question": "What is the bid submission deadline?",
+      "source_page": 4,
+      "tender": "Conservation Work of Urgen Pema Saambaling Chhoiling Gumba, Shivapuri Ga. pa. 2, Nuwakot"
+    },
+    {
+      "expected": "NRs. 64,500 (Sixty Four Thousand Five Hundred Rupees).",
+      "id": "E02",
+      "office": "Department of Archaeology",
+      "pdf": "ff372afe-works.pdf",
+      "question": "What is the minimum bid security amount?",
+      "source_page": 4,
+      "tender": "Conservation Work of Urgen Pema Saambaling Chhoiling Gumba, Shivapuri Ga. pa. 2, Nuwakot"
+    },
+    {
+      "expected": "Bids must be valid until 3/23/2027. The bid security must be valid for 30 days beyond the bid validity period, until 4/22/2027.",
+      "id": "E03",
+      "office": "Department of Archaeology",
+      "pdf": "ff372afe-works.pdf",
+      "question": "How long must bids stay valid, and how long must the bid security stay valid?",
+      "source_page": 4,
+      "tender": "Conservation Work of Urgen Pema Saambaling Chhoiling Gumba, Shivapuri Ga. pa. 2, Nuwakot"
+    },
+    {
+      "expected": "At 1:00 PM on 12/24/2026, at the office of the Department of Archaeology, Ramshahpath, in the presence of bidders' representatives who choose to attend.",
+      "id": "E04",
+      "office": "Department of Archaeology",
+      "pdf": "ff372afe-works.pdf",
+      "question": "When and where are the bids opened?",
+      "source_page": 4,
+      "tender": "Conservation Work of Urgen Pema Saambaling Chhoiling Gumba, Shivapuri Ga. pa. 2, Nuwakot"
+    },
+    {
+      "expected": "NRs. 48,00,000.00 (excluding VAT), calculated as total payments received for supply contracts completed or under execution over the last three years.",
+      "id": "E05",
+      "office": "Budhanilkantha Nagar Aspatal",
+      "pdf": "9dd48199-goods.pdf",
+      "question": "What is the minimum average annual turnover required?",
+      "source_page": 11,
+      "tender": "Supply, Delivery, Installation and Testing of X-ray System with Flat Panel Detector System"
+    },
+    {
+      "expected": "The last 2 years.",
+      "id": "E06",
+      "office": "Budhanilkantha Nagar Aspatal",
+      "pdf": "9dd48199-goods.pdf",
+      "question": "How many years of audited balance sheets and income statements must the bidder submit?",
+      "source_page": 11,
+      "tender": "Supply, Delivery, Installation and Testing of X-ray System with Flat Panel Detector System"
+    },
+    {
+      "expected": "Dharauti Khata, Account No. 1000156126300063, Prabhu Bank Limited, Hattigauda Branch, Kathmandu.",
+      "id": "E07",
+      "office": "Budhanilkantha Nagar Aspatal",
+      "pdf": "9dd48199-goods.pdf",
+      "question": "If the bidder pays the bid security in cash, where does the money go?",
+      "source_page": 12,
+      "tender": "Supply, Delivery, Installation and Testing of X-ray System with Flat Panel Detector System"
+    },
+    {
+      "expected": "NPR 65,625.00 (without VAT and contingency, but including PS).",
+      "id": "E08",
+      "office": "Office of the Kathmandu Metropolitan City",
+      "pdf": "0402a8bc-goods.pdf",
+      "question": "What is the minimum bid security amount?",
+      "source_page": 13,
+      "tender": "Supply, Delivery and Installation of 4-port GPON PoE ONU Switch"
+    },
+    {
+      "expected": "90 days from the bid submission deadline. The bid security must stay valid for 30 days beyond the bid validity period.",
+      "id": "E09",
+      "office": "Office of the Kathmandu Metropolitan City",
+      "pdf": "0402a8bc-goods.pdf",
+      "question": "How long must bids stay valid from the bid submission deadline?",
+      "source_page": 13,
+      "tender": "Supply, Delivery and Installation of 4-port GPON PoE ONU Switch"
+    },
+    {
+      "expected": "Unknown. The document is image-only (100 pages, about 200 characters of extractable text), so no deadline can be read from text extraction. OCR is required before this question can be answered.",
+      "id": "E10",
+      "office": "Rupa Rural Municipality",
+      "pdf": "026c9e9e-goods.pdf",
+      "question": "What is the bid submission deadline?",
+      "source_page": null,
+      "tender": "The Procurement of Agricultural Equipments (Cow Mat and Milk Can)"
+    }
+  ],
+  "version": 1
+}
